@@ -14,19 +14,20 @@
 //     orders its envoy Sylvain Astier to leave within 48 hours.
 //   - Two oil tankers hit naval mines and burn in the Strait of Hormuz;
 //     Tehran keeps the strait shut until the US lifts its blockade, and
-//     Trump points to a January window for a military campaign.
+//     the Houthis claim a strike on Ras Tanura, Saudi Arabia's largest
+//     refinery; Brent jumps 3.5% on oil fears.
 //   - A South African court rules the impeachment report against
 //     President Ramaphosa unlawful, over the $500,000 in stolen cash.
-//   - Six people, four adults and two boys aged 8 and 10, die when a
-//     Cessna 210 crashes into the sea off Mississippi's Horn Island.
+//   - A fuel tanker overturns on Cairo's ring road and bursts into
+//     flames, killing at least 31 people and injuring 21.
 //   - Bangladeshi garment workers win a 36% rise in the minimum wage
 //     after weeks of protests, though workers say it is still not
 //     enough.
-//   - Also today: NATO steps up air patrols after missiles crash in
-//     Poland, India and China hold border talks in Arunachal, the WHO
-//     urges an end to the US fuel blockade on Cuba, and Trump seeks
-//     faster federal executions. In sport, the IPL 2027 auction draws
-//     1,220 players and Gukesh draws chess Game 1 against Sindarov.
+//   - Also today: Ukraine hits a Russian airbase and damages five jets,
+//     Kim vows a wider tactical nuclear deployment, NATO steps up air
+//     patrols after missiles crash in Poland, and the WHO urges an end
+//     to the US fuel blockade on Cuba. In sport, Liverpool beat Club
+//     Brugge 3-0 and the IPL 2027 auction draws 1,220 players.
 //
 // The image lives beside this file as entry.png (1024 x 1024, under
 // 1 MiB). This program's only job is to deliver those exact bytes,

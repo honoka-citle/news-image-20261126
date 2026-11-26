@@ -8,11 +8,12 @@ One image that sums up the world's news of Thursday 26 November 2026: a
 one-page newspaper front sheet, dated in large type, whose lead story is
 Washington proposing tariffs of up to 25% on Indian goods — 17% if a
 trade deal is signed — with Pyongyang shutting Switzerland's diplomatic
-office and expelling its envoy, two tankers burning in the Strait of
+office and expelling its envoy, the Houthis striking Saudi Arabia's
+largest refinery at Ras Tanura as two tankers burn in the Strait of
 Hormuz, a South African court ruling the Ramaphosa impeachment report
-unlawful, six dead in a Cessna crash off Mississippi, and Bangladeshi
-garment workers winning a 36% pay rise, plus an "also today" strip and a
-sport line.
+unlawful, 31 dead in a fuel-tanker fire on Cairo's ring road, and
+Bangladeshi garment workers winning a 36% pay rise, plus an "also
+today" strip and a sport line.
 
 This repository is an entry to the [make.fun](https://make.fun) bounty
 [Sum up 26 November's world news in one image](https://make.fun/bounty/news-image-20261126).
